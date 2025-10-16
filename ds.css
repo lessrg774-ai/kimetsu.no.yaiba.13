@@ -1,0 +1,38 @@
+body{
+    background-image: url(../imagenes/204a4e81c348e25b77a673963bea191e.jpg);
+    background-size: cover;
+}
+.personajes{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.personaje{
+    margin: 20px;
+    width: 200px;
+    text-align: center;
+}
+.personaje img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.personaje h2{
+    font-size: 30px;
+    margin-top: 15px;
+}
+.personaje:hover{
+    transform: scale(1.1);
+}
+.ver-mas{
+    text-decoration: none;
+    color: #fff;
+    background-color: #333;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: background-color 0.2s ease;
+}
+.ver-mas:hover{
+    background-color: #555;
+}
